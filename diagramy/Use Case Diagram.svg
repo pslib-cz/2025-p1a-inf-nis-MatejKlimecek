@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 600" width="100%" height="100%">
+    <style>
+        .box { fill: none; stroke: #2c3e50; stroke-width: 2px; }
+        .uc { fill: #f8f9fa; stroke: #3498db; stroke-width: 2px; }
+        .line { stroke: #2c3e50; stroke-width: 2px; fill: none; }
+        .text-bold { font-family: sans-serif; font-weight: bold; font-size: 16px; fill: #2c3e50; }
+        .text-norm { font-family: sans-serif; font-size: 13px; fill: #34495e; }
+    </style>
+
+    <rect x="250" y="50" width="550" height="520" class="box" />
+    <text x="525" y="80" text-anchor="middle" class="text-bold">IS BlendHub</text>
+
+    <g stroke="#2c3e50" stroke-width="2" fill="none">
+        <circle cx="100" cy="180" r="10" />
+        <path d="M100 190 L100 220 M100 200 L80 210 M100 200 L120 210 M100 220 L85 240 M100 220 L115 240" />
+    </g>
+    <text x="100" y="260" text-anchor="middle" class="text-bold">Webový Uživatel</text>
+
+    <g stroke="#2c3e50" stroke-width="2" fill="none">
+        <circle cx="100" cy="430" r="10" />
+        <path d="M100 440 L100 470 M100 450 L80 460 M100 450 L120 460 M100 470 L85 490 M100 470 L115 490" />
+    </g>
+    <text x="100" y="510" text-anchor="middle" class="text-bold">Blender Tvůrce</text>
+
+    <g stroke="#2c3e50" stroke-width="2" fill="none">
+        <circle cx="880" cy="330" r="10" />
+        <path d="M880 340 L880 370 M880 350 L860 360 M880 350 L900 360 M880 370 L865 390 M880 370 L895 390" />
+    </g>
+    <text x="880" y="410" text-anchor="middle" class="text-bold">Server Core</text>
+
+    <ellipse cx="525" cy="120" rx="150" ry="25" class="uc" />
+    <text x="525" y="125" text-anchor="middle" class="text-norm">F-01, 06: Autentizace a profily</text>
+
+    <ellipse cx="525" cy="190" rx="150" ry="25" class="uc" />
+    <text x="525" y="195" text-anchor="middle" class="text-norm">F-02, 04, 07: Správa repozitářů</text>
+
+    <ellipse cx="525" cy="260" rx="150" ry="25" class="uc" />
+    <text x="525" y="265" text-anchor="middle" class="text-norm">F-03: Správa přístupových práv</text>
+
+    <ellipse cx="525" cy="330" rx="150" ry="25" class="uc" />
+    <text x="525" y="335" text-anchor="middle" class="text-norm">F-08, 09: Operace PUSH a PULL</text>
+
+    <ellipse cx="525" cy="400" rx="150" ry="25" class="uc" />
+    <text x="525" y="405" text-anchor="middle" class="text-norm">F-10, 11: Řešení konfliktů a větvení</text>
+
+    <ellipse cx="525" cy="470" rx="150" ry="25" class="uc" />
+    <text x="525" y="475" text-anchor="middle" class="text-norm">F-12: Automatické balení assetů</text>
+
+    <ellipse cx="525" cy="540" rx="150" ry="25" class="uc" />
+    <text x="525" y="545" text-anchor="middle" class="text-norm">F-13, 14: Extrakce a deduplikace</text>
+
+    <path d="M120 210 L375 120" class="line" />
+    <path d="M120 210 L375 190" class="line" />
+    <path d="M120 210 L375 260" class="line" />
+
+    <path d="M120 460 L375 120" class="line" />
+    <path d="M120 460 L375 330" class="line" />
+    <path d="M120 460 L375 400" class="line" />
+    <path d="M120 460 L375 470" class="line" />
+
+    <path d="M860 360 L675 330" class="line" />
+    <path d="M860 360 L675 540" class="line" />
+</svg>
