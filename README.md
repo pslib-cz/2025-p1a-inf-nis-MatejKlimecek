@@ -1,3 +1,5 @@
+https://pslib-cz.github.io/2025-p1a-inf-nis-MatejKlimecek/
+
 # BlendHub
 
 **BlendHub** je specializovaný informační a verzovací systém inspirovaný platformami GitHub a GitLab, avšak navržený specificky pro potřeby 3D grafiků, studií a vývojářů pracujících v programu **Blender**. Hlavním cílem projektu je vyřešit problematiku správy verzí a spolupráce u `.blend` souborů, kde běžné textové verzovací nástroje selhávají.
