@@ -28,7 +28,7 @@ body {
     right: 0;
     bottom: 0;
     background-image: url(./svgIcons/blenderUI.png);
-    filter: brightness(.25);
+    filter: brightness(.15);
     z-index: -1;
 }
 
@@ -39,15 +39,6 @@ body {
     font-size: 10rem;
     margin: auto;
     color: hsl(32, 100%, 49%)
-}
-
-.title2 {
-    font-family: "Staatliches", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 10rem;
-    margin: auto;
-    color: hsl(0, 0%, 99%);
 }
 
 .UMLTitle {
@@ -65,9 +56,7 @@ body {
     font-weight: 500;
     font-style: normal;
     margin: 0;
-    margin-bottom: 20px;
     font-size: 2rem;
-
 }
 
 h3 {
@@ -75,31 +64,15 @@ h3 {
     font-family: "Stack Sans Text", sans-serif;
     font-weight: 300;
     font-style: normal;
-    font-size: 1.5em;
-}
-
-.mainFunctionContainer {
-    display: flex;
-    flex-direction: row;
-    margin-bottom: 50px;
+    font-size: 1.2rem;
 }
 
 .mainFunction {
     display: flex;
     justify-content: center;
-    width: 275px;
-    background-color: hsl(200, 94%, 12%);
-    border-radius: 5px;
+    width: 60vw;
     margin: 10px;
-    padding: .1rem;
-    transition: background-color .5s;
 }
-
-.mainFunction:hover {
-    background-color: hsl(200, 93%, 18%);
-}
-
-
 
 .diagramContainer {
     display: flex;
@@ -138,12 +111,11 @@ h3 {
     justify-content: center;
     align-items: center;
     flex-direction: row;
-    background: #FF8800;
-    background: linear-gradient(180deg,#FF8800, #FF8800);
+    background: hsl(43, 100%, 79%);
     margin: 1rem;
+    margin-top: 3rem;
     padding: .5rem;
     max-width: 30rem;
-    box-shadow: .5rem .5rem black;
     border-radius: 1rem;
 }
 

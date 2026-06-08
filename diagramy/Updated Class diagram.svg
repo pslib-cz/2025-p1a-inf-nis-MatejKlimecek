@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 580" width="100%" height="100%">
+    <style>
+        .box { fill: #fdfdfd; stroke: #2c3e50; stroke-width: 2px; }
+        .line { stroke: #2c3e50; stroke-width: 2px; fill: none; }
+        .text-bold { font-family: sans-serif; font-weight: bold; font-size: 14px; fill: #2c3e50; }
+        .text-norm { font-family: monospace; font-size: 12px; fill: #34495e; }
+        .mult { font-family: sans-serif; font-size: 12px; font-weight: bold; fill: #e74c3c; }
+        .stereo { font-family: sans-serif; font-size: 11px; font-style: italic; fill: #7f8c8d; }
+    </style>
+
+    <rect x="50" y="50" width="220" height="150" class="box" />
+    <text x="160" y="70" text-anchor="middle" class="text-bold">User</text>
+    <line x1="50" y1="80" x2="270" y2="80" class="line" />
+    <text x="60" y="100" class="text-norm">+ id: UUID [PK]</text>
+    <text x="60" y="120" class="text-norm">+ username: String</text>
+    <text x="60" y="140" class="text-norm">+ email: String</text>
+    <text x="60" y="160" class="text-norm">+ password_hash: String</text>
+    <text x="60" y="180" class="text-norm">+ api_token: String</text>
+
+    <rect x="400" y="50" width="220" height="130" class="box" />
+    <text x="510" y="70" text-anchor="middle" class="text-bold">Repository</text>
+    <line x1="400" y1="80" x2="620" y2="80" class="line" />
+    <text x="410" y="100" class="text-norm">+ id: UUID [PK]</text>
+    <text x="410" y="120" class="text-norm">+ name: String</text>
+    <text x="410" y="140" class="text-norm">+ is_public: Boolean</text>
+    <text x="410" y="160" class="text-norm">+ status: RepoStatus</text>
+
+    <rect x="750" y="50" width="180" height="110" class="box" />
+    <text x="840" y="70" text-anchor="middle" class="text-bold">Branch</text>
+    <line x1="750" y1="80" x2="930" y2="80" class="line" />
+    <text x="760" y="100" class="text-norm">+ id: UUID [PK]</text>
+    <text x="760" y="120" class="text-norm">+ repo_id: UUID [FK]</text>
+    <text x="760" y="140" class="text-norm">+ name: String</text>
+
+    <rect x="50" y="300" width="220" height="110" class="box" />
+    <text x="160" y="320" text-anchor="middle" class="text-bold">RepoMember</text>
+    <line x1="50" y1="330" x2="270" y2="330" class="line" />
+    <text x="60" y="350" class="text-norm">+ repo_id: UUID [FK]</text>
+    <text x="60" y="370" class="text-norm">+ user_id: UUID [FK]</text>
+    <text x="60" y="390" class="text-norm">+ role: Role</text>
+
+    <rect x="750" y="250" width="180" height="150" class="box" />
+    <text x="840" y="270" text-anchor="middle" class="text-bold">Commit</text>
+    <line x1="750" y1="280" x2="930" y2="280" class="line" />
+    <text x="760" y="300" class="text-norm">+ id: UUID [PK]</text>
+    <text x="760" y="320" class="text-norm">+ branch_id: UUID [FK]</text>
+    <text x="760" y="340" class="text-norm">+ author_id: UUID [FK]</text>
+    <text x="760" y="360" class="text-norm">+ timestamp: DateTime</text>
+    <text x="760" y="380" class="text-norm">+ message: String</text>
+
+    <rect x="400" y="300" width="220" height="130" class="box" />
+    <text x="510" y="320" text-anchor="middle" class="text-bold">BlendFile</text>
+    <line x1="400" y1="330" x2="620" y2="330" class="line" />
+    <text x="410" y="350" class="text-norm">+ hash: String [PK]</text>
+    <text x="410" y="370" class="text-norm">+ name: String</text>
+    <text x="410" y="390" class="text-norm">+ size_bytes: Integer</text>
+    <text x="410" y="410" class="text-norm">+ storage_path: String</text>
+
+    <rect x="50" y="450" width="150" height="100" class="box" />
+    <text x="125" y="468" text-anchor="middle" class="stereo">«enumeration»</text>
+    <text x="125" y="485" text-anchor="middle" class="text-bold">Role</text>
+    <line x1="50" y1="495" x2="200" y2="495" class="line" />
+    <text x="60" y="515" class="text-norm">OWNER</text>
+    <text x="60" y="530" class="text-norm">EDITOR</text>
+    <text x="60" y="545" class="text-norm">VIEWER</text>
+
+    <rect x="230" y="450" width="150" height="100" class="box" />
+    <text x="305" y="468" text-anchor="middle" class="stereo">«enumeration»</text>
+    <text x="305" y="485" text-anchor="middle" class="text-bold">RepoStatus</text>
+    <line x1="230" y1="495" x2="380" y2="495" class="line" />
+    <text x="240" y="515" class="text-norm">ACTIVE</text>
+    <text x="240" y="530" class="text-norm">ARCHIVED</text>
+    <text x="240" y="545" class="text-norm">LOCKED</text>
+
+    <path d="M270 115 L400 115" class="line" />
+    <text x="280" y="105" class="mult">1</text>
+    <text x="385" y="105" class="mult">*</text>
+
+    <path d="M160 200 L160 300" class="line" />
+    <text x="165" y="215" class="mult">1</text>
+    <text x="165" y="290" class="mult">*</text>
+
+    <path d="M270 350 L330 350 L330 220 L510 220 L510 180" class="line" />
+    <text x="280" y="340" class="mult">*</text>
+    <text x="520" y="200" class="mult">1</text>
+
+    <path d="M620 105 L750 105" class="line" />
+    <text x="630" y="95" class="mult">1</text>
+    <text x="735" y="95" class="mult">*</text>
+
+    <path d="M840 160 L840 250" class="line" />
+    <text x="850" y="175" class="mult">1</text>
+    <text x="850" y="240" class="mult">*</text>
+
+    <path d="M750 350 L620 350" class="line" />
+    <text x="735" y="340" class="mult">*</text>
+    <text x="635" y="340" class="mult">*</text>
+</svg>
