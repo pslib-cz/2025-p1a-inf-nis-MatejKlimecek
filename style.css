@@ -7,6 +7,11 @@ body {
     background-color: hsl(200, 95%, 8%);
 }
 
+.titleWrapper{
+    display: flex;
+    flex-direction: row;
+}
+
 .mainScreen {
     width: 100%;
     display: flex;
@@ -36,16 +41,25 @@ body {
     color: hsl(32, 100%, 49%)
 }
 
+.title2 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 10rem;
+    margin: auto;
+    color: hsl(0, 0%, 99%);
+}
+
 .UMLTitle {
     font-family: "Staatliches", sans-serif;
     font-weight: 400;
     font-style: normal;
     font-size: 5rem;
     margin: auto;
-    color: hsl(0, 0%, 100%)
+    color: hsl(32, 100%, 49%);
 }
 
-h2 {
+.titleDescription {
     color: white;
     font-family: "Stack Sans Text", sans-serif;
     font-weight: 500;
@@ -91,15 +105,24 @@ h3 {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
     background-color: hsl(202, 85%, 3%);
     padding: 50px;
     width: 100%;
     box-sizing: border-box;
 }
 
+.diagramWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 3rem;
+}
 
-.diagramContainer img {
+
+.diagramWrapper img {
     width: 70%;            
     height: auto;
 }
@@ -115,7 +138,8 @@ h3 {
     justify-content: center;
     align-items: center;
     flex-direction: row;
-    background-color: hsl(32, 100%, 50%);
+    background: #FF8800;
+    background: linear-gradient(180deg,#FF8800, #FF8800);
     margin: 1rem;
     padding: .5rem;
     max-width: 30rem;
@@ -135,3 +159,13 @@ h3 {
 .descriptionIcon {
     max-width: 15%;
 }
+
+.diagramTitle{
+    color: white;
+    font-family: "Stack Sans Text", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    margin: 0;
+    font-size: 2rem;
+}
+

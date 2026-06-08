@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BlendHub</title>
+        <title>BlendHub</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
@@ -11,8 +11,11 @@
 </head>
 <body>
     <div class="mainScreen">
-        <h1 class="title">BlendHub</h1>
-    <h2>Specializovaný informační a verzovací systém pro Blender.</h2>
+        <div class="titleWrapper">
+            <h1 class="title">Blend</h1>
+            <h1 class="title2">Hub</h1>
+        </div>
+    <h2 class="titleDescription">Specializovaný informační a verzovací systém pro Blender.</h2>
     <div class="mainFunctionContainer">
         <div class="mainFunction">
             <h3>Verzování pro 3D</h3>
@@ -44,9 +47,18 @@
     </div>
     <div class="diagramContainer">
         <h1 class="UMLTitle">UML Diagramy</h1>
-        <img src="./diagramy/Class Diagram.svg" alt="UML Class Diagram">
-        <img src="./diagramy/Use Case Diagram.svg" alt="UML Use Case Diagram">
-        <img src="./diagramy/Deployment Diagram.svg" alt="UML Deployment Diagram">
+        <div class="diagramWrapper">
+            <h2 class="diagramTitle">Use Case Diagram</h2>
+            <img src="./diagramy/Use Case Diagram.svg" alt="UML Use Case Diagram">
+        </div>
+        <div class="diagramWrapper">
+            <h2 class="diagramTitle">Class Diagram</h2>
+            <img src="./diagramy/Class Diagram.svg" alt="UML Class Diagram">
+        </div>
+        <div class="diagramWrapper">
+            <h2 class="diagramTitle">Deployment Diagram</h2>
+            <img src="./diagramy/Deployment Diagram.svg" alt="UML Deployment Diagram">
+        </div>
     </div>
 </body>
 </html>
