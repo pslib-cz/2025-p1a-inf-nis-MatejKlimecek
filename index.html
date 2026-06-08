@@ -10,7 +10,8 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1 class="title">BlendHub</h1>
+    <div class="mainScreen">
+        <h1 class="title">BlendHub</h1>
     <h2>Specializovaný informační a verzovací systém pro Blender.</h2>
     <div class="mainFunctionContainer">
         <div class="mainFunction">
@@ -26,12 +27,20 @@
             <h3>Komunitní sdílení</h3>
         </div>
     </div>
-    <div class="description">
-        <p>BlendHub je specializovaný informační a verzovací systém inspirovaný platformami GitHub a GitLab, avšak navržený specificky pro potřeby 3D grafiků, studií a vývojářů pracujících v programu Blender. Hlavním cílem projektu je vyřešit problematiku správy verzí a spolupráce u .blend souborů, kde běžné textové verzovací nástroje selhávají.</p>
-
-        <p>Systém přináší efektivní správu projektů a umožňuje plynulou spolupráci více uživatelů na jedné scéně bez rizika vzájemného přepsání rozdělané práce. BlendHub podporuje standardní operace jako bezpečné odesílání změn na vzdálené úložiště (push), stahování aktualizací (pull) a větvení projektů (forkování) pro komunitní rozvoj, pokud to autor originálu povolí.</p>
-
-        <p>Klíčovou součástí ekosystému je vlastní add-on implementovaný přímo do rozhraní Blenderu. Tento add-on propojuje klientskou aplikaci se serverovým úložištěm, takže uživatelé mohou provádět synchronizaci, commitování a správu verzí v reálném čase, aniž by museli opouštět pracovní prostředí Blenderu nebo používat externí webový prohlížeč.</p>
+    <div class="descriptionContainer">
+        <div class="description">
+            <img src="./svgIcons/file-pencil-alt-1-svgrepo-com.svg" alt="file icon" class="descriptionIcon">
+            <p><b>BlendHub</b> je verzovací a kolaborační systém pro Blender — řeší správu .blend souborů tam, kde textové VCS selhávají.</p>
+        </div>
+        <div class="description">
+            <img src="./svgIcons/upload-svgrepo-com.svg" alt="file icon" class="descriptionIcon">
+            <p>Umožňuje pohodlnou správu projektů a spolupráci bez rizika přepsání práce. Podporuje <b>push, pull a fork</b> (pokud autor povolí).</p>
+        </div>
+        <div class="description">
+            <img src="./svgIcons/blender-1.svg" alt="file icon" class="descriptionIcon">
+            <p>Součástí je add‑on přímo v <b>Blenderu</b>, který synchronizuje projekt se serverem — <b>sync, commit a správa verzí</b> v reálném čase bez opuštění aplikace.</p>
+        </div>
+    </div>
     </div>
     <div class="diagramContainer">
         <h1 class="UMLTitle">UML Diagramy</h1>
